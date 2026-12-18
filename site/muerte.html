@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Muerte Island · Pepintrie guide</title><link rel="stylesheet" href="assets/guide.css"></head>
-<body><header><a class="brand" href="index.html">Pepintrie</a><nav><a href="index.html">Home</a><a href="install.html">Join the server</a><a href="coins.html">Coins</a><a href="muerte.html" aria-current=page>Muerte Island</a><a href="zombies.html">Zombie skins</a><a href="rules.html">Rules</a><a href="prices/index.html">Farm prices</a></nav><a class="lang" href="fr/muerte.html" hreflang="fr">Français</a></header>
+<body><header><a class="brand" href="index.html">Pepintrie</a><nav><a href="index.html">Home</a><a href="install.html">Join the server</a><a href="coins.html">Coins</a><a href="muerte.html" aria-current=page>Muerte Island</a><a href="zombies.html">Zombie skins</a><a href="rules.html">Island rules</a><a href="prices/index.html">Farm prices</a></nav><a class="lang" href="fr/muerte.html" hreflang="fr">Français</a></header>
 <main><h1>Muerte Island</h1>
 <p>A hunger-games game on an island. Eliminate the others and be the last one alive, or be the first to reach the <strong>End Place</strong> once the timer hits zero.</p>
 <p><a class="btn" href="#admin" onclick="document.getElementById('adm').open=true">Admin commands</a></p>
@@ -54,6 +54,15 @@
 <p><strong>Achievements:</strong> the <em>Muerte Island</em> tab pays netherite coins, once per player.</p>
 <p class="note">The Pacte, the Avatars and the Coliseum are disabled for now.</p>
 <h2 id="admin">Admin commands</h2>
+<h3>Becoming an admin</h3>
+<ol><li>An <strong>operator</strong> of the server gives you operator rights: <code>/op YourName</code> in the console.</li>
+<li>Run <code>/function muerte:admin/me</code>. You are now a Muerte admin: you receive the achievement claim requests with <strong>[Approve]</strong> and <strong>[Refuse]</strong> buttons.</li>
+<li>To stop being one, run <code>/function muerte:admin/not_me</code>.</li></ol>
+<h3>Starting a game</h3>
+<ol><li>Players pick a portal and click the button (see <em>Joining a game</em>).</li>
+<li>Optional: run <code>/function muerte:admin/test</code> first. A test game gives no coins, no achievements and records no win.</li>
+<li>Run <code>/function muerte:admin/start</code>. The timer appears for everyone.</li>
+<li>Use <code>admin/pause</code> and <code>admin/resume</code> to freeze the game, <code>admin/status</code> to see its state, and <code>admin/reset</code> to cancel it.</li></ol>
 <details id="adm"><summary>Show the admin commands</summary>
 <p>For admins only. Run them as <code>/function muerte:&lt;name&gt;</code>.</p>
 <table><tr><th>Command</th><th>What it does</th></tr>
