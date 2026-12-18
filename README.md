@@ -18,6 +18,6 @@ Put the latest release zip of `coin-datapack`, `zombie-skins` and `muerte-datapa
 
 ## Site
 
-- `site/`: static player guide (English), no build step. `site/prices/` is the farm price calculator (French UI), moved here from `minecraft-farm-prices`.
+- `site/`: static player guide in English (root) and French (`fr/`), no build step. `site/prices/` is the farm price calculator (French UI), moved here from `minecraft-farm-prices`.
 - `.github/workflows/pages.yml` deploys `site/` on every push to `main`. Enable it once in *Settings → Pages → Source: GitHub Actions* (a private repository needs a plan that supports Pages for private repos).
 - Preview locally: `python3 -m http.server -d site`.
