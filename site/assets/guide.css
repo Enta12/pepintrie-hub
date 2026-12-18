@@ -15,3 +15,6 @@ summary{cursor:pointer;color:#e39b5c}
 .shot{margin:0}.shot img{width:100%;height:auto;border-radius:8px;border:1px solid #4a3b2e;display:block}
 .shot img.px{width:auto;max-width:100%;image-rendering:pixelated;background:#000;padding:.4rem;border-radius:6px}
 .shot figcaption{font-size:.85rem;color:#9b8a78;margin-top:.3rem}
+.pact{display:flex;gap:1.2rem;flex-wrap:wrap;margin:1rem 0}.pact figure{margin:0;text-align:center;font-size:.85rem;color:#c9b8a6}
+.pact img{width:84px;height:auto;image-rendering:pixelated;display:block;margin:0 auto .3rem}
+h3{color:#e39b5c}

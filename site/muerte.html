@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Muerte Island · Pepintrie guide</title><link rel="stylesheet" href="assets/guide.css"></head>
-<body><header><a class="brand" href="index.html">Pepintrie</a><nav><a href="index.html">Home</a><a href="install.html">Join the server</a><a href="coins.html">Coins</a><a href="muerte.html" aria-current=page>Muerte Island</a><a href="zombies.html">Zombie skins</a><a href="prices/index.html">Farm prices</a></nav><a class="lang" href="fr/muerte.html" hreflang="fr">Français</a></header>
+<body><header><a class="brand" href="index.html">Pepintrie</a><nav><a href="index.html">Home</a><a href="install.html">Join the server</a><a href="coins.html">Coins</a><a href="muerte.html" aria-current=page>Muerte Island</a><a href="zombies.html">Zombie skins</a><a href="rules.html">Rules</a><a href="prices/index.html">Farm prices</a></nav><a class="lang" href="fr/muerte.html" hreflang="fr">Français</a></header>
 <main><h1>Muerte Island</h1>
 <p>A hunger-games game on an island. Eliminate the others and be the last one alive, or be the first to reach the <strong>End Place</strong> once the timer hits zero.</p>
 <p><a class="btn" href="#admin" onclick="document.getElementById('adm').open=true">Admin commands</a></p>
@@ -20,6 +20,20 @@
 <li><strong>Rewards:</strong> 1 netherite coin per kill, paid at the end. The winner also gets one per participant.</li>
 <li><strong>Bounty:</strong> killing the previous winner pays 2<sup>n</sup> coins, where n is their win streak (capped). The bounty is spent when collected.</li></ul>
 <div class="shots"><figure class="shot"><img src="assets/shots/locator-far.png" alt="End Place marker far away" class="px"><figcaption>Far away</figcaption></figure><figure class="shot"><img src="assets/shots/locator-near.png" alt="End Place marker close" class="px"><figcaption>Close</figcaption></figure></div>
+<h2 id="spectator">Spectator mode</h2>
+<p>When you die in a game, you become a <strong>spectator</strong>. You stay in the game and watch the rest of it:</p>
+<ul><li><strong>You follow a living player.</strong> Your view is locked in first person on that player. You cannot fly away, and you cannot leave their view. At the start you follow the first player available.</li>
+<li><strong>Sneak to switch.</strong> Each time you press sneak (Shift), you jump to the next living player you can follow. After the last one, you go back to the first.</li>
+<li><strong>The action bar</strong> tells you who you follow and how many players are still alive.</li>
+<li><strong>If your target dies or hides,</strong> you are moved to another living player automatically, with a message in chat.</li>
+<li><strong>If nobody can be followed,</strong> your screen goes black and you stay locked at a fixed point until someone can be followed again or the game ends.</li>
+<li>Everyone hears thunder for each death.</li></ul>
+<h3 id="invisible">Not being followed: <code>/trigger invisible</code></h3>
+<p>Alive participants can run <code>/trigger invisible</code> to become <strong>unfollowable</strong>: spectators can no longer pick you as a target.</p>
+<ul><li>You get the message "You can no longer be followed."</li>
+<li>Spectators already following you are moved to another living player right away.</li>
+<li>Run the same command again to become followable again ("You can be followed again.").</li>
+<li>It only affects spectators. Other living players still see you normally, so it does not make you hidden in the game.</li></ul>
 <h2>After the game</h2>
 <ol><li>The winner is <strong>not</strong> teleported automatically: they receive a message to click to teleport.</li>
 <li>Every player returns to the portal and writes in the <strong>book next to the button</strong>: a death message, or a win message for the winner. <strong>Do not sign the book.</strong> It is shared by all games, so leave it unsigned.</li>
@@ -27,10 +41,13 @@
 <li>The winner goes to the winner's room on the second floor and receives the gold. Meanwhile, the other participants watch a firework show.</li>
 <li>The winner earns a <strong>new build on the Hub island</strong> (not on the game island) and chooses, on the first floor, what will be added to the island for the next game.</li></ol>
 <div class="shots"><figure class="shot"><img src="assets/shots/winner-tp.jpg" alt="Winner teleport message"><figcaption>The winner's message: click it to teleport.</figcaption></figure><figure class="shot"><img src="assets/shots/winner-room.jpg" alt="The winner's room entrance"><figcaption>The room reserved for the winner.</figcaption></figure></div>
+<h2 id="pacte">Pacte de Balca</h2>
+<p>The Pacte is an item you hold when you die to come back as a Spirit. Its seal wears out with each game. <strong>It is disabled for now.</strong></p>
+<div class="pact"><figure><img src="assets/pact/neuf.png" alt="New seal"><figcaption>New seal<br>4 games left</figcaption></figure><figure><img src="assets/pact/fissure.png" alt="Cracked seal"><figcaption>Cracked seal<br>3 left</figcaption></figure><figure><img src="assets/pact/effrite.png" alt="Crumbling seal"><figcaption>Crumbling seal<br>2 left</figcaption></figure><figure><img src="assets/pact/mourant.png" alt="Dying seal"><figcaption>Dying seal<br>last game</figcaption></figure></div>
 <h2>Commands you can use</h2>
 <table><tr><th>Command</th><th>Effect</th></tr>
 <tr><td><code>/trigger help</code></td><td>In-game help, in English or French.</td></tr>
-<tr><td><code>/trigger invisible</code></td><td>Toggle whether spectators can follow you.</td></tr>
+<tr><td><a href="#invisible"><code>/trigger invisible</code></a></td><td>Toggle whether spectators can follow you.</td></tr>
 <tr><td><code>/trigger reclaim</code></td><td>Claim the point of an accidental death (fall, lava, fire, mist). First come, first served, 5 minutes max.</td></tr>
 <tr><td><code>/trigger endtp</code></td><td>Last survivor: teleport to the final point.</td></tr>
 <tr><td><code>/trigger claim</code></td><td>Ask an admin to approve an achievement that cannot be detected automatically.</td></tr></table>
