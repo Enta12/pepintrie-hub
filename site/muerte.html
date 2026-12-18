@@ -3,26 +3,49 @@
 <title>Muerte Island · Pepintrie guide</title><link rel="stylesheet" href="assets/guide.css"></head>
 <body><header><a class="brand" href="index.html">Pepintrie</a><nav><a href="index.html">Home</a><a href="install.html">Join the server</a><a href="coins.html">Coins</a><a href="muerte.html" aria-current=page>Muerte Island</a><a href="zombies.html">Zombie skins</a><a href="prices/index.html">Farm prices</a></nav><a class="lang" href="fr/muerte.html" hreflang="fr">Français</a></header>
 <main><h1>Muerte Island</h1>
-<p>A hunger-games match on an island. Eliminate the others and be the last one alive, or be the first to reach the <strong>End Place</strong> once the timer hits zero.</p>
-<h2>How a match goes</h2>
-<ol><li>An admin registers the players and starts the match: a short countdown, then a boss bar shows who is alive.</li>
-<li>A direct kill scores at once and is announced in chat.</li>
+<p>A hunger-games game on an island. Eliminate the others and be the last one alive, or be the first to reach the <strong>End Place</strong> once the timer hits zero.</p>
+<p><a class="btn" href="#admin" onclick="document.getElementById('adm').open=true">Admin commands</a></p>
+<h2>Joining a game</h2>
+<ol><li>Before a game, a dispenser draws a <strong>color</strong>. That color tells you which portal is yours.</li>
+<li>Go to your portal and step through it. You arrive on the other side, <strong>in the Nether</strong>, not on the island: you stay there.</li>
+<li>Click the <strong>button</strong> to take part in the game.</li>
+<li>Wait for an admin to start the game. A timer appears.</li>
+<li>When the timer ends, go back through the portal: you arrive in the Overworld, on the island.</li></ol>
+<h2>During the game</h2>
+<ul><li>A direct kill scores at once and is announced in chat.</li>
 <li>Every death plays a lightning sound for everyone. The dead player becomes a spectator following a living player; sneak to switch target.</li>
-<li>Near the end, a random <strong>End Place</strong> is revealed (10 minutes before the end). The first survivor inside it at zero wins.</li>
-<li>The winner is teleported to the final point; spectators are resurrected like with a totem.</li></ol>
-<h2>Rules to know</h2>
-<ul><li><strong>Mist:</strong> stay on the island. Past the border you get a warning, then effects, then you die after 15 seconds.</li>
+<li><strong>Mist:</strong> stay on the island. Past the border you get a warning, then effects, then you die after 15 seconds.</li>
+<li><strong>End Place:</strong> near the end, a random place is revealed (10 minutes before the end). The first survivor inside it at zero wins. A locator bar points to it.</li>
 <li><strong>Rewards:</strong> 1 netherite coin per kill, paid at the end. The winner also gets one per participant.</li>
 <li><strong>Bounty:</strong> killing the previous winner pays 2<sup>n</sup> coins, where n is their win streak (capped). The bounty is spent when collected.</li></ul>
+<h2>After the game</h2>
+<ol><li>The winner is <strong>not</strong> teleported automatically: they receive a message to click to teleport.</li>
+<li>Every player returns to the portal and writes in the <strong>book next to the button</strong>: a death message, or a win message for the winner. <strong>Do not sign the book.</strong> It is shared by all games, so leave it unsigned.</li>
+<li>Participants can then return to the Hub.</li>
+<li>The winner goes to the winner's room on the second floor and receives the gold. Meanwhile, the other participants watch a firework show.</li>
+<li>The winner earns a <strong>new build on the Hub island</strong> (not on the game island) and chooses, on the first floor, what will be added to the island for the next game.</li></ol>
 <h2>Commands you can use</h2>
-<table><tr><th>Command</th><th>What it does</th></tr>
+<table><tr><th>Command</th><th>Effect</th></tr>
 <tr><td><code>/trigger help</code></td><td>In-game help, in English or French.</td></tr>
 <tr><td><code>/trigger invisible</code></td><td>Toggle whether spectators can follow you.</td></tr>
 <tr><td><code>/trigger reclaim</code></td><td>Claim the point of an accidental death (fall, lava, fire, mist). First come, first served, 5 minutes max.</td></tr>
 <tr><td><code>/trigger endtp</code></td><td>Last survivor: teleport to the final point.</td></tr>
 <tr><td><code>/trigger claim</code></td><td>Ask an admin to approve an achievement that cannot be detected automatically.</td></tr></table>
-<h2>Hub features</h2>
-<ul><li><strong>Pacte de Balca:</strong> buy it from the priest for netherite coins and hold it when you die: you return as a Spirit in your cell. It lasts four matches and shows its wear in its seal.</li>
-<li><strong>Avatar:</strong> before a match, buy an Avatar at the counter. It is a zombie with your skin that waits in the Hub, picks up gear you drop, and can be sent into the island. Its kills count for you.</li>
-<li><strong>Coliseum:</strong> when enabled, the first two to die fight each other and the winner returns to the match.</li>
-<li><strong>Achievements:</strong> the <em>Muerte Island</em> tab pays netherite coins, once per player.</li></ul></main><footer>Player guide for the Pepintrie server. Spotted a mistake? Open an issue on the <a href="https://github.com/Enta12/pepintrie-hub">hub repository</a>.</footer></body></html>
+<p><strong>Achievements:</strong> the <em>Muerte Island</em> tab pays netherite coins, once per player.</p>
+<p class="note">The Pacte, the Avatars and the Coliseum are disabled for now.</p>
+<h2 id="admin">Admin commands</h2>
+<details id="adm"><summary>Show the admin commands</summary>
+<p>For admins only. Run them as <code>/function muerte:&lt;name&gt;</code>.</p>
+<table><tr><th>Command</th><th>What it does</th></tr>
+<tr><td><code>admin/start</code></td><td>Start the game.</td></tr>
+<tr><td><code>admin/test</code></td><td>Test game: no coins, no achievements, no win recorded.</td></tr>
+<tr><td><code>admin/pause</code>, <code>admin/resume</code></td><td>Freeze or resume the game.</td></tr>
+<tr><td><code>admin/reset</code></td><td>Reset everything (keeps the config, achievements and streaks).</td></tr>
+<tr><td><code>admin/status</code></td><td>Show the game state.</td></tr>
+<tr><td><code>admin/me</code></td><td>Receive achievement claim requests.</td></tr>
+<tr><td><code>admin/wins_set {player:"Name",value:N}</code>, <code>admin/wins_reset</code>, <code>admin/wins_cap {value:N}</code></td><td>Win streaks and the bounty cap.</td></tr>
+<tr><td><code>border/set {radius:N}</code>, <code>border/clear</code></td><td>Set the Mist border around the island (run at its center), or remove it.</td></tr>
+<tr><td><code>endplace/add</code>, <code>add_named</code>, <code>remove</code>, <code>list</code>, <code>clear</code></td><td>Manage the End Places.</td></tr>
+<tr><td><code>endpoint/set</code>, <code>endpoint/clear</code></td><td>Set the final teleport point at your position, or remove it.</td></tr>
+<tr><td><code>place/list</code>, <code>place/remove {id}</code>, <code>place/clear</code></td><td>Manage the named places.</td></tr></table>
+<p>The same list is available in game with <code>/function muerte:admin/help</code>.</p></details></main><footer>Player guide for the Pepintrie server. Spotted a mistake? Open an issue on the <a href="https://github.com/Enta12/pepintrie-hub">hub repository</a>.</footer><script>if(location.hash==='#admin')document.getElementById('adm').open=true</script></body></html>

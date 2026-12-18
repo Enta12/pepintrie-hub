@@ -4,16 +4,26 @@
 <body><header><a class="brand" href="index.html">Pepintrie</a><nav><a href="index.html">Accueil</a><a href="install.html">Rejoindre</a><a href="coins.html">Pièces</a><a href="muerte.html" aria-current=page>Île de la Muerte</a><a href="zombies.html">Skins de zombies</a><a href="../prices/index.html">Prix des fermes</a></nav><a class="lang" href="../muerte.html" hreflang="en">English</a></header>
 <main><h1>Île de la Muerte</h1>
 <p>Une partie façon hunger games sur une île. Élimine les autres et sois le dernier en vie, ou le premier à atteindre le <strong>Lieu de la Fin</strong> quand le minuteur tombe à zéro.</p>
-<h2>Déroulé d'une partie</h2>
-<ol><li>Un admin inscrit les joueurs et lance la partie : court décompte, puis une barre de boss montre qui est en vie.</li>
-<li>Un kill direct rapporte le point tout de suite et s'affiche dans le chat.</li>
+<p><a class="btn" href="#admin" onclick="document.getElementById('adm').open=true">Commandes admin</a></p>
+<h2>Rejoindre une partie</h2>
+<ol><li>Avant une partie, un dispenser tire une <strong>couleur</strong>. Cette couleur indique quel portail est le tien.</li>
+<li>Va à ton portail et traverse-le. Tu arrives de l'autre côté, <strong>dans le Nether</strong>, et non sur l'île : tu y restes.</li>
+<li>Clique sur le <strong>bouton</strong> pour participer à la partie.</li>
+<li>Attends qu'un admin lance la partie. Un minuteur apparaît.</li>
+<li>À la fin du minuteur, retraverse le portail : tu arrives dans l'Overworld, sur l'île.</li></ol>
+<h2>Pendant la partie</h2>
+<ul><li>Un kill direct rapporte le point tout de suite et s'affiche dans le chat.</li>
 <li>Chaque mort joue un son de foudre pour tout le monde. Le mort devient spectateur et suit un vivant ; accroupis-toi pour changer de cible.</li>
-<li>Vers la fin, un <strong>Lieu de la Fin</strong> tiré au hasard est révélé (10 minutes avant la fin). Le premier survivant à l'intérieur à zéro gagne.</li>
-<li>Le gagnant est téléporté au point final ; les spectateurs sont ressuscités façon totem.</li></ol>
-<h2>Règles à connaître</h2>
-<ul><li><strong>Brume :</strong> reste sur l'île. Passé la bordure : avertissement, puis effets, puis mort au bout de 15 secondes.</li>
+<li><strong>Brume :</strong> reste sur l'île. Passé la bordure : avertissement, puis effets, puis mort au bout de 15 secondes.</li>
+<li><strong>Lieu de la Fin :</strong> vers la fin, un lieu tiré au hasard est révélé (10 minutes avant la fin). Le premier survivant à l'intérieur à zéro gagne. Une barre de localisation le montre.</li>
 <li><strong>Récompenses :</strong> 1 pièce netherite par kill, versée à la fin. Le gagnant reçoit en plus une pièce par participant.</li>
 <li><strong>Prime :</strong> tuer le gagnant précédent rapporte 2<sup>n</sup> pièces, n étant sa série de victoires (plafonnée). La prime est consommée une fois encaissée.</li></ul>
+<h2>Après la partie</h2>
+<ol><li>Le gagnant n'est <strong>pas</strong> téléporté automatiquement : il reçoit un message sur lequel cliquer pour se téléporter.</li>
+<li>Chaque joueur retourne au portail et écrit dans le <strong>livre à côté du bouton</strong> : un message de mort, ou un message de victoire pour le gagnant. <strong>Ne signe pas le livre.</strong> Il sert pour toutes les parties, donc laisse-le non signé.</li>
+<li>Les participants peuvent ensuite retourner au Hub.</li>
+<li>Le gagnant va dans la salle réservée au gagnant, au deuxième étage, et reçoit l'or. Pendant ce temps, les autres participants admirent un feu d'artifice.</li>
+<li>Le gagnant gagne une <strong>nouvelle construction sur l'île du Hub</strong> (pas sur l'île de jeu) et choisit, au premier étage, ce qui sera ajouté à l'île pour la prochaine partie.</li></ol>
 <h2>Commandes utiles</h2>
 <table><tr><th>Commande</th><th>Effet</th></tr>
 <tr><td><code>/trigger help</code></td><td>Aide en jeu, en français ou en anglais.</td></tr>
@@ -21,8 +31,21 @@
 <tr><td><code>/trigger reclaim</code></td><td>Réclame le point d'une mort accidentelle (chute, lave, feu, brume). Premier arrivé, premier servi, 5 minutes max.</td></tr>
 <tr><td><code>/trigger endtp</code></td><td>Dernier survivant : téléportation au point final.</td></tr>
 <tr><td><code>/trigger claim</code></td><td>Demande à un admin de valider un succès qui ne se détecte pas automatiquement.</td></tr></table>
-<h2>Le Hub</h2>
-<ul><li><strong>Pacte de Balca :</strong> achète-le au prêtre contre des pièces netherite et tiens-le en main quand tu meurs : tu reviens en Esprit dans ta cellule. Il dure quatre parties et son sceau montre l'usure.</li>
-<li><strong>Avatar :</strong> avant une partie, achète un Avatar au comptoir. C'est un zombie à ton skin qui attend dans le Hub, ramasse l'équipement que tu jettes et peut être envoyé sur l'île. Ses kills te reviennent.</li>
-<li><strong>Colisée :</strong> quand il est activé, les deux premiers morts s'affrontent et le gagnant revient en jeu.</li>
-<li><strong>Succès :</strong> l'onglet <em>Île de la Muerte</em> rapporte des pièces netherite, une seule fois par joueur.</li></ul></main><footer>Guide du joueur du serveur Pepintrie. Une erreur ? Ouvre une issue sur le <a href="https://github.com/Enta12/pepintrie-hub">dépôt hub</a>.</footer></body></html>
+<p><strong>Succès :</strong> l'onglet <em>Île de la Muerte</em> rapporte des pièces netherite, une seule fois par joueur.</p>
+<p class="note">Le Pacte, les Avatars et le Colisée sont désactivés pour l'instant.</p>
+<h2 id="admin">Commandes admin</h2>
+<details id="adm"><summary>Afficher les commandes admin</summary>
+<p>Réservé aux admins. À lancer avec <code>/function muerte:&lt;name&gt;</code>.</p>
+<table><tr><th>Commande</th><th>Effet</th></tr>
+<tr><td><code>admin/start</code></td><td>Démarre la partie.</td></tr>
+<tr><td><code>admin/test</code></td><td>Partie test : ni pièces, ni succès, ni victoire enregistrée.</td></tr>
+<tr><td><code>admin/pause</code>, <code>admin/resume</code></td><td>Fige ou reprend la partie.</td></tr>
+<tr><td><code>admin/reset</code></td><td>Remet tout à zéro (garde la config, les succès et les séries).</td></tr>
+<tr><td><code>admin/status</code></td><td>Affiche l'état de la partie.</td></tr>
+<tr><td><code>admin/me</code></td><td>Recevoir les demandes de succès à valider.</td></tr>
+<tr><td><code>admin/wins_set {player:"Name",value:N}</code>, <code>admin/wins_reset</code>, <code>admin/wins_cap {value:N}</code></td><td>Séries de victoires et plafond de la prime.</td></tr>
+<tr><td><code>border/set {radius:N}</code>, <code>border/clear</code></td><td>Pose la bordure de Brume autour de l'île (au centre de l'île), ou la retire.</td></tr>
+<tr><td><code>endplace/add</code>, <code>add_named</code>, <code>remove</code>, <code>list</code>, <code>clear</code></td><td>Gère les Lieux de la Fin.</td></tr>
+<tr><td><code>endpoint/set</code>, <code>endpoint/clear</code></td><td>Définit le point de téléportation final à ta position, ou le retire.</td></tr>
+<tr><td><code>place/list</code>, <code>place/remove {id}</code>, <code>place/clear</code></td><td>Gère les lieux nommés.</td></tr></table>
+<p>La même liste est disponible en jeu avec <code>/function muerte:admin/help</code>.</p></details></main><footer>Guide du joueur du serveur Pepintrie. Une erreur ? Ouvre une issue sur le <a href="https://github.com/Enta12/pepintrie-hub">dépôt hub</a>.</footer><script>if(location.hash==='#admin')document.getElementById('adm').open=true</script></body></html>

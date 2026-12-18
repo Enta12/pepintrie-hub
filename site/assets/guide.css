@@ -9,4 +9,5 @@ code{background:#2a211a;padding:.1rem .35rem;border-radius:4px}.note{border-left
 .card:hover{border-color:#b87333}.card h2{margin:.1rem 0;font-size:1.15rem}.card p{margin:0;color:#c9b8a6}
 .coins{display:flex;gap:1.5rem}.coins figure{margin:0;text-align:center}.coins img{width:64px;image-rendering:pixelated}
 .lang{margin-left:auto;border:1px solid #b87333;border-radius:6px;padding:.2rem .6rem;color:#e39b5c;text-decoration:none}
-footer{max-width:46rem;margin:2rem auto;padding:0 1.2rem;color:#9b8a78;font-size:.9rem}
+footer{max-width:46rem;margin:2rem auto;padding:0 1.2rem;color:#9b8a78;font-size:.9rem}.btn{display:inline-block;background:#b87333;color:#fff;text-decoration:none;padding:.4rem .9rem;border-radius:6px}
+summary{cursor:pointer;color:#e39b5c}
