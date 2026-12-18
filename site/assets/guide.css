@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,sans-serif;background:#1b1612;color:#eadfd2}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding:.8rem 1.2rem;background:#2a211a;border-bottom:3px solid #b87333}
+.brand{font-weight:700;font-size:1.3rem;color:#e39b5c;text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:.2rem}
+nav a{color:#eadfd2;text-decoration:none;padding:.3rem .7rem;border-radius:6px}nav a:hover,nav a[aria-current]{background:#b87333;color:#fff}
+main{max-width:46rem;margin:0 auto;padding:1.5rem 1.2rem}h1,h2{color:#e39b5c;line-height:1.2}a{color:#f0b27a}
+table{border-collapse:collapse;width:100%;margin:1rem 0}td,th{border:1px solid #4a3b2e;padding:.45rem .7rem;text-align:left}th{background:#2a211a}
+code{background:#2a211a;padding:.1rem .35rem;border-radius:4px}.note{border-left:4px solid #b87333;padding:.4rem 1rem;background:#2a211a}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem}.card{background:#2a211a;border:1px solid #4a3b2e;border-radius:10px;padding:1rem;text-decoration:none;color:inherit}
+.card:hover{border-color:#b87333}.card h2{margin:.1rem 0;font-size:1.15rem}.card p{margin:0;color:#c9b8a6}
+.coins{display:flex;gap:1.5rem}.coins figure{margin:0;text-align:center}.coins img{width:64px;image-rendering:pixelated}
+footer{max-width:46rem;margin:2rem auto;padding:0 1.2rem;color:#9b8a78;font-size:.9rem}
