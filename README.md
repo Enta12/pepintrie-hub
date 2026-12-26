@@ -18,6 +18,10 @@ Entry point of the Pepintrie Minecraft server: the map of every repository, whic
 
 Put the latest release zip of `coin-datapack`, `zombie-skins`, `muerte-datapack`, `phantom-fullmoon-datapack` and `charged-creeper-heads-datapack` in the world's `datapacks/` folder, then `/reload`. The creeper heads pack also needs Vanilla Tweaks' More Mob Heads, loaded before it (`/datapack list`). The resource pack is served by the server (`resource-pack=` in `server.properties`, managed by Copper Panel).
 
+## Community datapacks on the server
+
+From Modrinth, described on the guide page `site/datapacks.html`: Shrieker can summon warden, No Enderman Grief, Bell Finds All Raiders, Armor Statues Datapack, Player Drops Head, Mini Blocks.
+
 ## Site
 
 - `site/`: static player guide in English (root) and French (`fr/`), no build step. `site/prices/` is the farm price calculator (French UI), moved here from `minecraft-farm-prices`.
